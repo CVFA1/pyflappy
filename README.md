@@ -1,4 +1,4 @@
-***Basically, Flappy Bird in Python.***
+***Basically, Flappy Bird on Python.***
 
 ### How to play?
 1. Install pygame:
